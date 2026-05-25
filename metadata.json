@@ -1,0 +1,6 @@
+{
+  "name": "Cold Call Challenge Tracker",
+  "description": "A streamlined visual prospect dialer and company categorizer to list, track, and qualify lead call states (Interested, Rejected, Deal Closed) alongside a simple CRM pipeline tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
